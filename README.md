@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abutalha%20Parkote&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=AWS%20%7C%20Cloud%20%7C%20DevOps&descAlignY=57&descSize=18" alt="Abutalha Parkote - AWS, Cloud and DevOps"/>
 </p>
 
-<h3 align="center">Aspiring Cloud and DevOps Engineer · Final-year MCA Student</h3>
+<h3 align="center">Aspiring Cloud and DevOps Engineer · Post Graduate MCA 2026 - A Grade (CGPA: 8.4) </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parkote-abutalha"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
